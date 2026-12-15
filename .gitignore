@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Written by the running service
+data/reports.json
+
+.idea/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+ASSIGNMENT.md
+ASSIGNMENT.pdf
